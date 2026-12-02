@@ -18,6 +18,7 @@
 | ------- | ------- |
 | [0100-same-tree](https://github.com/pankaj1130yadav/-DSA-Problem-solve/tree/main/0100-same-tree/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/pankaj1130yadav/-DSA-Problem-solve/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
+| [1202-smallest-string-with-swaps](https://github.com/pankaj1130yadav/-DSA-Problem-solve/tree/main/1202-smallest-string-with-swaps/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -65,6 +66,7 @@
 | [1004-max-consecutive-ones-iii](https://github.com/pankaj1130yadav/-DSA-Problem-solve/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/pankaj1130yadav/-DSA-Problem-solve/tree/main/1011-capacity-to-ship-packages-within-d-days/) | Medium |
 | [1046-last-stone-weight](https://github.com/pankaj1130yadav/-DSA-Problem-solve/tree/main/1046-last-stone-weight/) | Easy |
+| [1202-smallest-string-with-swaps](https://github.com/pankaj1130yadav/-DSA-Problem-solve/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1329-sort-the-matrix-diagonally](https://github.com/pankaj1130yadav/-DSA-Problem-solve/tree/main/1329-sort-the-matrix-diagonally/) | Medium |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/pankaj1130yadav/-DSA-Problem-solve/tree/main/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/) | Medium |
 | [1480-running-sum-of-1d-array](https://github.com/pankaj1130yadav/-DSA-Problem-solve/tree/main/1480-running-sum-of-1d-array/) | Easy |
@@ -93,6 +95,7 @@
 | [0881-boats-to-save-people](https://github.com/pankaj1130yadav/-DSA-Problem-solve/tree/main/0881-boats-to-save-people/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/pankaj1130yadav/-DSA-Problem-solve/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/pankaj1130yadav/-DSA-Problem-solve/tree/main/0977-squares-of-a-sorted-array/) | Easy |
+| [1202-smallest-string-with-swaps](https://github.com/pankaj1130yadav/-DSA-Problem-solve/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1329-sort-the-matrix-diagonally](https://github.com/pankaj1130yadav/-DSA-Problem-solve/tree/main/1329-sort-the-matrix-diagonally/) | Medium |
 | [1552-magnetic-force-between-two-balls](https://github.com/pankaj1130yadav/-DSA-Problem-solve/tree/main/1552-magnetic-force-between-two-balls/) | Medium |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/pankaj1130yadav/-DSA-Problem-solve/tree/main/1913-maximum-product-difference-between-two-pairs/) | Easy |
@@ -148,6 +151,7 @@
 | [0567-permutation-in-string](https://github.com/pankaj1130yadav/-DSA-Problem-solve/tree/main/0567-permutation-in-string/) | Medium |
 | [0692-top-k-frequent-words](https://github.com/pankaj1130yadav/-DSA-Problem-solve/tree/main/0692-top-k-frequent-words/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/pankaj1130yadav/-DSA-Problem-solve/tree/main/0904-fruit-into-baskets/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/pankaj1130yadav/-DSA-Problem-solve/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1496-path-crossing](https://github.com/pankaj1130yadav/-DSA-Problem-solve/tree/main/1496-path-crossing/) | Easy |
 | [1624-largest-substring-between-two-equal-characters](https://github.com/pankaj1130yadav/-DSA-Problem-solve/tree/main/1624-largest-substring-between-two-equal-characters/) | Easy |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/pankaj1130yadav/-DSA-Problem-solve/tree/main/2225-find-players-with-zero-or-one-losses/) | Medium |
@@ -247,6 +251,7 @@
 | [0438-find-all-anagrams-in-a-string](https://github.com/pankaj1130yadav/-DSA-Problem-solve/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 | [0567-permutation-in-string](https://github.com/pankaj1130yadav/-DSA-Problem-solve/tree/main/0567-permutation-in-string/) | Medium |
 | [0692-top-k-frequent-words](https://github.com/pankaj1130yadav/-DSA-Problem-solve/tree/main/0692-top-k-frequent-words/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/pankaj1130yadav/-DSA-Problem-solve/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1422-maximum-score-after-splitting-a-string](https://github.com/pankaj1130yadav/-DSA-Problem-solve/tree/main/1422-maximum-score-after-splitting-a-string/) | Easy |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/pankaj1130yadav/-DSA-Problem-solve/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
 | [1496-path-crossing](https://github.com/pankaj1130yadav/-DSA-Problem-solve/tree/main/1496-path-crossing/) | Easy |
@@ -322,6 +327,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/pankaj1130yadav/-DSA-Problem-solve/tree/main/0128-longest-consecutive-sequence/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/pankaj1130yadav/-DSA-Problem-solve/tree/main/1202-smallest-string-with-swaps/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -399,6 +405,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0100-same-tree](https://github.com/pankaj1130yadav/-DSA-Problem-solve/tree/main/0100-same-tree/) | Easy |
+| [1202-smallest-string-with-swaps](https://github.com/pankaj1130yadav/-DSA-Problem-solve/tree/main/1202-smallest-string-with-swaps/) | Medium |
 ## Treap
 | Problem Name | Difficulty |
 | ------- | ------- |
